@@ -20,4 +20,9 @@ Para usar sua própria moldura, coloque um PNG transparente 1080 × 1920 na raiz
 
 Os scripts passaram na verificação sintática do Node. Um teste em Chromium com os mesmos scripts inseridos diretamente no documento confirmou importação, geração e download de JPEG 1080 × 1920, fluxo de câmera simulada, zoom 4x, centralização, ampliação, alternância simulada e timer de 3 segundos, sem erros JavaScript. A navegação local foi bloqueada pelo ambiente, portanto o site publicado, o compartilhamento nativo, a câmera física e os gestos em Android/iPhone ainda precisam ser testados. A lógica original limita zoom e movimentação à câmera ao vivo, não às fotos importadas; esta característica foi preservada.
 
-Antes do evento: testar Safari no iPhone e Chrome no Android, câmeras frontal/traseira, zoom de pinça, arraste, centralizar, galeria, timers, download, compartilhamento e QR. Usar navegador normal em vez do navegador interno de redes sociais quando possível. As imagens finais são JPEG vertical de 1080 × 1920; a resolução efetiva do conteúdo depende da câmera ou imagem de origem.
+Antes do evento: testar Safari no iPhone e Chrome no Android, câmeras frontal/traseira, zoom de pinça, arraste, centralizar, galeria, timers, download, compartilhamento e QR. Usar navegador normal em vez do navegador interno de redes sociais quando possível. As imagens finais são JPEG vertical de 1080 × 1920 ou horizontal de 1920 × 1080; a resolução efetiva do conteúdo depende da câmera ou imagem de origem.
+
+## Formato horizontal
+Use o botão Formato antes de capturar ou importar uma foto. A moldura muda junto com a resolução. Após salvar, use Outra foto para trocar o formato. Esta versão requer novos testes em celulares físicos.
+
+Validação desta atualização: teste em Chromium com scripts inseridos no documento confirmou alternância de formato e importação/exportação JPEG em 1920 × 1080 e 1080 × 1920, sem erros JavaScript. Câmeras físicas e compartilhamento nativo não foram testados nesta atualização.
