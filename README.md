@@ -25,6 +25,8 @@ Para personalizar o retrato, coloque um PNG transparente de 1080 × 1920 na raiz
 
 O zoom e o arraste funcionam na câmera ao vivo. As fotos são processadas no próprio aparelho.
 
+Em telas baixas na horizontal, a prévia fica à esquerda e os controles à direita. Os botões principais ocupam uma linha inteira nessa configuração.
+
 ## Testes
 
 A detecção automática foi testada com mudanças simuladas da orientação da janela em ambas as direções, seleção manual, retorno ao modo automático, rotação durante o carregamento da moldura e após concluir uma foto. Os testes abaixo foram executados no pacote anterior à inclusão da detecção automática.
