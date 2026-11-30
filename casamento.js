@@ -14,5 +14,6 @@ window.CASAMENTO = {
     papel: '#faf3e7', dourado: '#9f7744', verde: '#66765c', letra: '#463a30'
   },
   molduraPersonalizada: '', // Opcional: 'minha-moldura.png' (1080 x 1920, transparente, arquivo local)
+  molduraHorizontal: '', // Opcional: 'moldura-paisagem.png' (1920 x 1080, transparente, arquivo local)
   logoPersonalizado: '' // Opcional: 'logo.png' (arquivo local, também usado como favicon)
 };

@@ -6,7 +6,7 @@ Versão independente do JN Foto (https://github.com/Celc-Schroeder/JN-fotos), co
 
 Edite `casamento.js` com os nomes, data, monograma, cores, textos e, se desejar, Instagram e hashtag. A moldura e o monograma padrão são desenhados automaticamente no navegador a partir dessas opções. Os PNGs inclusos são as artes personalizadas para este casamento (fallbacks); não são atualizados em disco ao editar a configuração.
 
-Para usar sua própria moldura, coloque um PNG transparente 1080 × 1920 na raiz e informe seu nome em `molduraPersonalizada`. Para usar um logotipo próprio, coloque seu PNG na raiz e informe `logoPersonalizado`. Para garantir o ícone de atalho no iOS, substitua também `favicon.png` pelo logotipo final e prefira usar esse arquivo em `logoPersonalizado`. Configuração atual: Rosineia & Marciano, 12/12/2026, R & M, #casamento.
+Para personalizar o retrato, coloque um PNG transparente de 1080 × 1920 na raiz e informe o nome em `molduraPersonalizada`. Para personalizar a paisagem, use um PNG transparente de 1920 × 1080 e informe o nome em `molduraHorizontal`. Para usar um logotipo próprio, coloque seu PNG na raiz e informe `logoPersonalizado`. Para garantir o ícone de atalho no iOS, substitua também `favicon.png` pelo logotipo final e prefira usar esse arquivo em `logoPersonalizado`. Configuração atual: Rosineia & Marciano, 12/12/2026, R & M, #casamento.
 
 ## Publicar sem alterar o JN Foto
 
@@ -16,13 +16,18 @@ Para usar sua própria moldura, coloque um PNG transparente 1080 × 1920 na raiz
 4. Quando o GitHub Pages exibir o endereço, acesse via HTTPS e permita o uso da câmera no navegador.
 5. O arquivo QR-Code.png aponta para https://celc-schroeder.github.io/casamento-rosineia-marciano/ (endereço sugerido, ainda não publicado ou confirmado). Se escolher outra conta ou outro nome, gere um QR novo com o endereço correto. Teste o QR após publicar e antes de imprimir.
 
-## Validação
+## Tirar fotos em retrato ou paisagem
 
-Os scripts passaram na verificação sintática do Node. Um teste em Chromium com os mesmos scripts inseridos diretamente no documento confirmou importação, geração e download de JPEG 1080 × 1920, fluxo de câmera simulada, zoom 4x, centralização, ampliação, alternância simulada e timer de 3 segundos, sem erros JavaScript. A navegação local foi bloqueada pelo ambiente, portanto o site publicado, o compartilhamento nativo, a câmera física e os gestos em Android/iPhone ainda precisam ser testados. A lógica original limita zoom e movimentação à câmera ao vivo, não às fotos importadas; esta característica foi preservada.
+1. Abra o sistema e entre pela câmera ou pela galeria.
+2. No seletor **Orientação da foto**, escolha **Retrato · 1080 × 1920** ou **Paisagem · 1920 × 1080**. O retrato é o formato inicial. Para escolher o formato antes de importar, entre pela câmera ou feche o seletor de arquivos da tela inicial e use **Galeria** após ajustar a orientação.
+3. Confira a moldura na prévia, tire uma foto ou escolha um arquivo da galeria e salve o JPEG. A moldura segue o formato selecionado. A foto de origem é recortada proporcionalmente para preencher o quadro.
+4. Use **Outra foto** para voltar à prévia ou trocar a orientação.
 
-Antes do evento: testar Safari no iPhone e Chrome no Android, câmeras frontal/traseira, zoom de pinça, arraste, centralizar, galeria, timers, download, compartilhamento e QR. Usar navegador normal em vez do navegador interno de redes sociais quando possível. As imagens finais são JPEG vertical de 1080 × 1920 ou horizontal de 1920 × 1080; a resolução efetiva do conteúdo depende da câmera ou imagem de origem.
+O zoom e o arraste funcionam na câmera ao vivo. As fotos são processadas no próprio aparelho.
 
-## Formato horizontal
-Use o botão Formato antes de capturar ou importar uma foto. A moldura muda junto com a resolução. Após salvar, use Outra foto para trocar o formato. Esta versão requer novos testes em celulares físicos.
+## Testes desta atualização
 
-Validação desta atualização: teste em Chromium com scripts inseridos no documento confirmou alternância de formato e importação/exportação JPEG em 1920 × 1080 e 1080 × 1920, sem erros JavaScript. Câmeras físicas e compartilhamento nativo não foram testados nesta atualização.
+- Sintaxe verificada nos três scripts JavaScript.
+- Chrome com câmera simulada: captura e JPEG nos dois formatos, zoom 4×, centralização e temporizador de 3 segundos em paisagem.
+- Chrome com uma imagem de teste da galeria: alternância retrato → paisagem → retrato, resolução da prévia e do JPEG decodificado, aplicação da moldura com janela transparente, acionamento do download e retorno por **Outra foto**.
+- Validação física pendente: câmera frontal e traseira, gestos de toque e compartilhamento nativo no Safari do iPhone e no Chrome do Android. Após publicar, confira também o endereço do QR Code em um celular.
