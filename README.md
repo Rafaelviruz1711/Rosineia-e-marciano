@@ -19,13 +19,15 @@ Para personalizar o retrato, coloque um PNG transparente de 1080 × 1920 na raiz
 ## Tirar fotos em retrato ou paisagem
 
 1. Abra o sistema e entre pela câmera ou pela galeria.
-2. No seletor **Orientação da foto**, escolha **Retrato · 1080 × 1920** ou **Paisagem · 1920 × 1080**. O retrato é o formato inicial. Para escolher o formato antes de importar, entre pela câmera ou feche o seletor de arquivos da tela inicial e use **Galeria** após ajustar a orientação.
+2. O seletor **Orientação da foto** começa em **Automática**. Gire o celular e confira a mudança da prévia e da moldura. Se a rotação estiver bloqueada no aparelho ou no navegador, desbloqueie-a ou selecione **Retrato · 1080 × 1920** ou **Paisagem · 1920 × 1080** manualmente. Para selecionar manualmente antes de importar, feche o seletor de arquivos inicial e use **Galeria** depois de ajustar a orientação.
 3. Confira a moldura na prévia, tire uma foto ou escolha um arquivo da galeria e salve o JPEG. A moldura segue o formato selecionado. A foto de origem é recortada proporcionalmente para preencher o quadro.
 4. Use **Outra foto** para voltar à prévia ou trocar a orientação.
 
 O zoom e o arraste funcionam na câmera ao vivo. As fotos são processadas no próprio aparelho.
 
-## Testes desta atualização
+## Testes
+
+A detecção automática foi testada com mudanças simuladas da orientação da janela em ambas as direções, seleção manual, retorno ao modo automático, rotação durante o carregamento da moldura e após concluir uma foto. Os testes abaixo foram executados no pacote anterior à inclusão da detecção automática.
 
 - Sintaxe verificada nos três scripts JavaScript.
 - Chrome com câmera simulada: captura e JPEG nos dois formatos, zoom 4×, centralização e temporizador de 3 segundos em paisagem.
