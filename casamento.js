@@ -8,6 +8,7 @@ window.CASAMENTO = {
   frase: 'O amor merece ser lembrado.',
   tituloBoasVindas: 'Celebre esse amor com a gente!',
   textoBoasVindas: 'Registre momentos inesquecíveis e compartilhe suas lembranças.',
+  envioDrive: 'https://script.google.com/macros/s/AKfycbwjxEhuzU_JrXFkLa3iCVtWZr3tDmHycNgDtJVftA_jzEuJ79iBSqY6xUNueOgpclI/exec', // Cole aqui a URL /exec do aplicativo da Web.
   cores: {
     top: '#354770', base: '#19243d', text: '#fcfaff', muted: '#e1e4fa',
     gold: '#ccd2ff', ink: '#212b4d', stage: '#283a5c', border: '#8292bd', button: '#3f517a',
