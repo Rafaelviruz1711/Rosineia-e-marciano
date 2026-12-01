@@ -9,9 +9,9 @@ window.CASAMENTO = {
   tituloBoasVindas: 'Celebre esse amor com a gente!',
   textoBoasVindas: 'Registre momentos inesquecíveis e compartilhe suas lembranças.',
   cores: {
-    top: '#453a32', base: '#211e1b', text: '#fffaf2', muted: '#e1d4c4',
-    gold: '#e7c899', ink: '#30251d', stage: '#3a342d', border: '#a58a68', button: '#514235',
-    papel: '#faf3e7', dourado: '#9f7744', verde: '#66765c', letra: '#463a30'
+    top: '#354770', base: '#19243d', text: '#fcfaff', muted: '#e1e4fa',
+    gold: '#ccd2ff', ink: '#212b4d', stage: '#283a5c', border: '#8292bd', button: '#3f517a',
+    papel: '#f4f3ff', dourado: '#555f93', verde: '#53756a', letra: '#303957'
   },
   molduraPersonalizada: '', // Opcional: 'minha-moldura.png' (1080 x 1920, transparente, arquivo local)
   molduraHorizontal: '', // Opcional: 'moldura-paisagem.png' (1920 x 1080, transparente, arquivo local)

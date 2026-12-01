@@ -4,9 +4,9 @@ Versão independente do JN Foto (https://github.com/Celc-Schroeder/JN-fotos), co
 
 ## Personalizar
 
-Edite `casamento.js` com os nomes, data, monograma, cores, textos e, se desejar, Instagram e hashtag. A moldura e o monograma padrão são desenhados automaticamente no navegador a partir dessas opções. Os PNGs inclusos são as artes personalizadas para este casamento (fallbacks); não são atualizados em disco ao editar a configuração.
+Edite `casamento.js` com os nomes, data, monograma, cores, textos e, se desejar, Instagram e hashtag. A moldura e o monograma padrão são desenhados automaticamente no navegador a partir dessas opções. Os SVGs inclusos são as versões estáticas do tema de hortênsias. A página gera as artes em uso com os valores de casamento.js.
 
-Para personalizar o retrato, coloque um PNG transparente de 1080 × 1920 na raiz e informe o nome em `molduraPersonalizada`. Para personalizar a paisagem, use um PNG transparente de 1920 × 1080 e informe o nome em `molduraHorizontal`. Para usar um logotipo próprio, coloque seu PNG na raiz e informe `logoPersonalizado`. Para garantir o ícone de atalho no iOS, substitua também `favicon.png` pelo logotipo final e prefira usar esse arquivo em `logoPersonalizado`. Configuração atual: Rosineia & Marciano, 12/12/2026, R & M, #casamento.
+Para personalizar o retrato, coloque um PNG transparente de 1080 × 1920 na raiz e informe o nome em `molduraPersonalizada`. Para personalizar a paisagem, use um PNG transparente de 1920 × 1080 e informe o nome em `molduraHorizontal`. Para usar um logotipo próprio, coloque seu PNG na raiz e informe `logoPersonalizado`. Para garantir o ícone de atalho no iOS, informe o caminho de um PNG em `logoPersonalizado`. Configuração atual: Rosineia & Marciano, 12/12/2026, R & M, #casamento.
 
 ## Publicar sem alterar o JN Foto
 
